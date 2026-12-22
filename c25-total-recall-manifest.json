@@ -1,0 +1,25 @@
+{
+  "repo": "Constellation25/c25-repodepo",
+  "stack": [
+    ".json(22)",
+    ".png(20)",
+    "no_ext(7)",
+    ".html(7)"
+  ],
+  "what_it_does": "Local-first AGI agent orchestration platform \u2014 built to run **on your hardware**, keep data **on-device**, and ship automations fa",
+  "file_count": 79,
+  "gh_pages_url": "https://constellation25.github.io/c25-repodepo/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-repodepo/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-repodepo/docs/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-repodepo/docs/deployment.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-repodepo/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-repodepo/docs/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-repodepo/docs/deployment.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/c25-repodepo/INDEX_DISCOVERY.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/c25-repodepo/README.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/c25-repodepo/docs/README.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/c25-repodepo/docs/deployment.md"
+  ],
+  "synced_at": "2026-12-21T21:13:36.232612"
+}
